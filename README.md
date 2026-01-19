@@ -102,10 +102,10 @@ This will start a local server at `http://localhost:8000`. You can interact with
 If you use the videobrowser in your research, please cite:
 
 ```bibtex
-@misc{liang2025videobrowsecompbenchmarkingagenticvideo,
-      title={Video-BrowseComp: Benchmarking Agentic Video Research on Open Web}, 
-      author={Zhengyang Liang and Yan Shu and Xiangrui Liu and Minghao Qin and Kaixin Liang and Paolo Rota and Nicu Sebe and Zheng Liu and Lizi Liao},
-      year={2025},
+@misc{liang2026videobrowseragenticopenwebvideo,
+      title={Video-Browser: Towards Agentic Open-web Video Browsing}, 
+      author={Zhengyang Liang and Yan Shu and Xiangrui Liu and Minghao Qin and Kaixin Liang and Nicu Sebe and Zheng Liu and Lizi Liao},
+      year={2026},
       eprint={2512.23044},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
