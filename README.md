@@ -1,3 +1,5 @@
+
+
 # Video-Browser: Towards Agentic Open-web Video Browsing
 
 VideoBrowser is an autonomous AI agent designed to research, watch, and analyze video content to answer complex user queries. It implements the **Pyramidal Perception** for efficient video understanding.
@@ -25,7 +27,7 @@ VideoBrowser is an autonomous AI agent designed to research, watch, and analyze 
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/Video-Browser.git
+git clone https://github.com/chrisx599/Video-Browser.git
 cd Video-Browser
 
 # Recommended: Create a virtual environment
